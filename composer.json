@@ -1,7 +1,7 @@
 {
   "require": {
     "php": ">=7.4.0",
-    "getkirby/cms": "^3.0",
+    "getkirby/cms": "^6.0",
     "johannschopplich/kirby-extended": "^2.0"
   },
   "config": {
